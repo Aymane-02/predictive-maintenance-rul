@@ -1,0 +1,5 @@
+# data artifacts
+data/_*.npy
+data/_*.csv
+__pycache__/
+.ipynb_checkpoints/
